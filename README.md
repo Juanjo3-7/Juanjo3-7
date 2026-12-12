@@ -17,6 +17,10 @@
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-juanjo3--7.github.io-FF8A1F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://juanjo3-7.github.io)
+
+<br/>
+
 ![Seguidores](https://img.shields.io/github/followers/Juanjo3-7?label=Seguidores&style=social)
 ![Visitas](https://komarev.com/ghpvc/?username=Juanjo3-7&label=Visitas&color=3B82F6&style=flat)
 
@@ -115,28 +119,31 @@ Ejercicio de **programación orientada a objetos** que practica clases abstracta
   <tr>
     <td colspan="2" valign="top">
 
-### 🎓 Skillverse — Plataforma de aprendizaje gamificado
+### 🎓 Questudia — Plataforma de aprendizaje gamificado
 
 <p align="center">
-  <img src="./skillverse-preview.png" alt="Presentación de Skillverse y su interfaz" width="65%" />
+  <img src="./questudia-preview.jpg" alt="Wireframe del panel principal de Questudia" width="80%" />
 </p>
 
-Plataforma web educativa que combina el aprendizaje con mecánicas inspiradas en los videojuegos, para convertir el estudio en una experiencia más interactiva.
+Proyecto final de DAW: plataforma web donde los estudiantes avanzan por módulos, misiones diarias, niveles con XP y cuestionarios. Análisis y diseño completos (casos de uso, modelo ER, arquitectura y wireframes) y desarrollo por sprints con API REST.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql" alt="HTML, CSS, JavaScript, PHP y MySQL" />
+  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,figma" alt="Laravel, PHP, MariaDB/MySQL y Figma" />
 </p>
 
-**HTML · CSS · JavaScript · PHP · MySQL**
+**Laravel · PHP · MariaDB · API REST · Figma**
 
-**Estado:** En desarrollo.
+**Estado:** En desarrollo (2026–2027).
 
 </td>
   </tr>
 </table>
-## 📊 Actividad en GitHub
 
-<div align="center">
+<p align="center">
+  <a href="https://juanjo3-7.github.io"><b>👉 Ver todos los proyectos en mi portfolio</b></a>
+</p>
+
+---
 
 ## 📊 Actividad en GitHub
 
@@ -164,7 +171,9 @@ Seguir creciendo como **desarrollador Full Stack Junior**, consolidar mis conoci
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Juanjo3--7-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Juanjo3-7)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-jos%C3%A9-vegara-d%C3%ADaz-122364386/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visitar-FF8A1F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://juanjo3-7.github.io)
+[![Email](https://img.shields.io/badge/Email-Escr%C3%ADbeme-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juanjosevegaradiaz37@gmail.com)
 
 </div>
 
