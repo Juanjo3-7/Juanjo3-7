@@ -134,7 +134,7 @@ En **Bimfloat** produje con IA generativa personajes, portadas, escenarios anima
   </tr>
 </table>
 
-**Otros:** [Cinder Signal](https://github.com/Juanjo3-7/cinder-signal-night-dispatch), un prototipo de juego 2D en JavaScript creado con IA · [Shinigami POO](https://github.com/Juanjo3-7/bleach-shinigami-poo), un ejercicio de clase de Java.
+**Otros:** [Questudia Quiz API](https://github.com/Juanjo3-7/questudia-quiz-api), una API REST en Python con FastAPI, tests y CI · [Cinder Signal](https://github.com/Juanjo3-7/cinder-signal-night-dispatch), un prototipo de juego 2D en JavaScript creado con IA · [Shinigami POO](https://github.com/Juanjo3-7/bleach-shinigami-poo), un ejercicio de clase de Java.
 
 <p align="center">
   <a href="https://juanjo3-7.github.io"><b>👉 Ver todos los proyectos en mi portfolio</b></a>
