@@ -85,44 +85,11 @@ Soy **Juan José**, estudiante de **Desarrollo de Aplicaciones Web (DAW)** y **d
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-
-### 🎮 CINDER SIGNAL: NIGHT DISPATCH
-
-Videojuego indie para PC de **supervivencia táctica**, centrado en la linterna, la exploración y la toma de decisiones.
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,html,css,nodejs" alt="JavaScript, HTML, CSS y Node.js" />
-</p>
-
-**Electron · JavaScript · HTML · CSS**
-
-[![Ver repositorio](https://img.shields.io/badge/VER_REPOSITORIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Juanjo3-7/cinder-signal-night-dispatch)
-
-</td>
-    <td width="50%" valign="top">
-
-### ⚔️ Bleach Shinigami — POO en Java
-
-Ejercicio de **programación orientada a objetos** que practica clases abstractas, herencia, composición y polimorfismo.
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,maven" alt="Java y Maven" />
-</p>
-
-**Java · Maven · POO**
-
-[![Ver repositorio](https://img.shields.io/badge/VER_REPOSITORIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Juanjo3-7/bleach-shinigami-poo)
-
-</td>
-  </tr>
-  <tr>
     <td colspan="2" valign="top">
 
 ### 🎓 Questudia — Plataforma de aprendizaje gamificado
 
 <p align="center">
-  <img src="./questudia-preview.jpg" alt="Wireframe del panel principal de Questudia" width="80%" />
 </p>
 
 Proyecto final de DAW: plataforma web donde los estudiantes avanzan por módulos, misiones diarias, niveles con XP y cuestionarios. Análisis y diseño completos (casos de uso, modelo ER, arquitectura y wireframes) y desarrollo por sprints con API REST.
@@ -137,7 +104,37 @@ Proyecto final de DAW: plataforma web donde los estudiantes avanzan por módulos
 
 </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🏝️ Albruma — Simulador 3D en Godot
+
+<img src="./albruma-preview.jpg" alt="Captura de Albruma: la isla con los Brotes" width="100%" />
+
+Simulador divino de vida artificial: unos náufragos de arcilla llegan a una isla rodeada de bruma y tú, un dios olvidado, les guías con visiones y regalos hasta que fundan una ciudad. Isla procedural, habitantes con carácter y relaciones, modo en primera persona con diálogos, guardado y pruebas automáticas.
+
+<p>
+  <img src="https://skillicons.dev/icons?i=godot,python" alt="Godot y Python" />
+</p>
+
+**Godot 4 · GDScript · Shaders · Desarrollo con IA**
+
+</td>
+    <td width="50%" valign="top">
+
+### 🎬 Producción audiovisual con IA
+
+
+En **Bimfloat** produje con IA generativa personajes, portadas, escenarios animados y videoclips musicales para juegos infantiles de Nintendo Switch y Android.
+
+**IA de imagen · vídeo · música · edición y subtitulado**
+
+
+</td>
+  </tr>
 </table>
+
+**Otros:** [Cinder Signal](https://github.com/Juanjo3-7/cinder-signal-night-dispatch), un prototipo de juego 2D en JavaScript creado con IA · [Shinigami POO](https://github.com/Juanjo3-7/bleach-shinigami-poo), un ejercicio de clase de Java.
 
 <p align="center">
   <a href="https://juanjo3-7.github.io"><b>👉 Ver todos los proyectos en mi portfolio</b></a>
